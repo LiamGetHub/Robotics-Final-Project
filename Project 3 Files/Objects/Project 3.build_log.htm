@@ -1,0 +1,130 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.23.0.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Matthew Trimble, Gonzaga University, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.23
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 4 (build 422)
+Assembler:       Armasm.exe V5.06 update 4 (build 422)
+Linker/Locator:  ArmLink.exe V5.06 update 4 (build 422)
+Library Manager: ArmAr.exe V5.06 update 4 (build 422)
+Hex Converter:   FromElf.exe V5.06 update 4 (build 422)
+CPU DLL:         SARMCM3.DLL V5.23
+Dialog DLL:      DCM.DLL V1.15.0.0
+Target DLL:      lmidk-agdi.dll V???
+Dialog DLL:      TCM.DLL V1.27.0.0
+ 
+<h2>Project:</h2>
+C:\Users\jthompson10\Downloads\Project 3 Files\Project 3 Files\Project 3.uvprojx
+Project File Date:  12/14/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 4 (build 422)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'Target 1'
+assembling osasm_V2.s...
+assembling Keypad.s...
+assembling LCD.s...
+LCD.s(285): warning: A1581W: Added 2 bytes of padding at address 0x222
+assembling ASCII_Conversions.s...
+assembling startup_TM4C123.s...
+RTE\Device\TM4C123GH6PM\startup_TM4C123.s(403): warning: A1274W: '\' at end of comment
+compiling system_TM4C123.c...
+compiling ADC.c...
+compiling Keypad.c...
+Keypad.h(9): warning:  #1295-D: Deprecated declaration Init_Keypad - give arg types
+  void Init_Keypad();
+Keypad.h(10): warning:  #1295-D: Deprecated declaration Read_Key - give arg types
+  void Read_Key();
+Keypad.h(11): warning:  #1295-D: Deprecated declaration Delay1ms - give arg types
+  void Delay1ms();
+Keypad.c: 3 warnings, 0 errors
+compiling LCD.c...
+LCD.h(9): warning:  #1295-D: Deprecated declaration Delay1ms - give arg types
+  void Delay1ms();
+LCD.h(10): warning:  #1295-D: Deprecated declaration Delay10us - give arg types
+  void Delay10us();
+LCD.h(11): warning:  #1295-D: Deprecated declaration Set_Position - give arg types
+  void Set_Position();
+LCD.h(12): warning:  #1295-D: Deprecated declaration Display_Msg - give arg types
+  void Display_Msg();
+LCD.h(13): warning:  #1295-D: Deprecated declaration Display_Char - give arg types
+  void Display_Char();
+LCD.h(14): warning:  #1295-D: Deprecated declaration Init_Clock - give arg types
+  void Init_Clock();
+LCD.h(15): warning:  #1295-D: Deprecated declaration Init_LCD - give arg types
+  void Init_LCD();
+LCD.h(16): warning:  #1295-D: Deprecated declaration Init_LCD_Ports - give arg types
+  void Init_LCD_Ports();
+LCD.h(17): warning:  #1295-D: Deprecated declaration Config_LCD - give arg types
+  void Config_LCD();
+LCD.c: 9 warnings, 0 errors
+compiling PWM.c...
+compiling os_v2.c...
+compiling Voltage2RPM.c...
+compiling main.c...
+LCD.h(9): warning:  #1295-D: Deprecated declaration Delay1ms - give arg types
+  void Delay1ms();
+LCD.h(10): warning:  #1295-D: Deprecated declaration Delay10us - give arg types
+  void Delay10us();
+LCD.h(11): warning:  #1295-D: Deprecated declaration Set_Position - give arg types
+  void Set_Position();
+LCD.h(12): warning:  #1295-D: Deprecated declaration Display_Msg - give arg types
+  void Display_Msg();
+LCD.h(13): warning:  #1295-D: Deprecated declaration Display_Char - give arg types
+  void Display_Char();
+LCD.h(14): warning:  #1295-D: Deprecated declaration Init_Clock - give arg types
+  void Init_Clock();
+LCD.h(15): warning:  #1295-D: Deprecated declaration Init_LCD - give arg types
+  void Init_LCD();
+LCD.h(16): warning:  #1295-D: Deprecated declaration Init_LCD_Ports - give arg types
+  void Init_LCD_Ports();
+LCD.h(17): warning:  #1295-D: Deprecated declaration Config_LCD - give arg types
+  void Config_LCD();
+Keypad.h(9): warning:  #1295-D: Deprecated declaration Init_Keypad - give arg types
+  void Init_Keypad();
+Keypad.h(10): warning:  #1295-D: Deprecated declaration Read_Key - give arg types
+  void Read_Key();
+Keypad.h(11): warning:  #1295-D: Deprecated declaration Delay1ms - give arg types
+  void Delay1ms();
+main.c: 12 warnings, 0 errors
+linking...
+Program Size: Code=5344 RO-data=652 RW-data=116 ZI-data=2348  
+".\Objects\Project 3.axf" - 0 Error(s), 26 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM::CMSIS:CORE:5.5.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.5.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.TM4C_DFP.1.1.0.pack
+                Keil::Device:Startup:1.0.1
+                Texas Instruments Tiva C Series Device Support and Examples
+   * Component: Startup Version: 1.0.1
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Target_1
+  C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.8.0\CMSIS\Core\Include
+  C:\Keil_v5\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.5.0
+
+   * Component: Keil::Device:Startup:1.0.1
+      Source file:   Device\Source\ARM\startup_TM4C123.s
+      Source file:   Device\Source\system_TM4C123.c
+      Include file:  Device\Include\TM4C123\TM4C123.h
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
